@@ -1,0 +1,7 @@
+{
+  "name": "self-improvement",
+  "description": "Injects self-improvement reminders during agent bootstrap",
+  "events": ["agent:bootstrap"],
+  "handler": "./handler.js",
+  "enabled": true
+}
